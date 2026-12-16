@@ -1,0 +1,10 @@
+{
+    "project_name": "House Price Prediction",
+    "model_name": "XGBoost",
+    "algorithm": "XGBRegressor",
+    "mae": 12742.3212890625,
+    "rmse": 21491.549222892238,
+    "r2_score": 0.9423905611038208,
+    "dataset": "AmesHousing.csv",
+    "training_date": "2026-12-16 00:25:22"
+}
