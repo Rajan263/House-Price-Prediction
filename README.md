@@ -8,11 +8,11 @@ An end-to-end Machine Learning portfolio project that estimates residential sale
 
 ### Property input form
 
-![Property input form](screenshots/property-input-form.png)
+![Property input form](screenshots/screenshotsproperty-input-form.png)
 
 ### Prediction result
 
-![Prediction result](screenshots/prediction-result.png)
+![Prediction result](screenshots/screenshotsprediction-result.png)
 
 ## Project Overview
 
